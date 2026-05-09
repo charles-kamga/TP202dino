@@ -5,7 +5,7 @@
 
 // Les 3 sons
 let musicJeu: HTMLAudioElement = new Audio("sounds/musique.m4a");
-let sonDebut: HTMLAudioElement = new Audio("sounds/start.m4a");
+
 let sonGameOver: HTMLAudioElement = new Audio("sounds/gameover.wav");
 
 // Musique en boucle pendant le jeu
