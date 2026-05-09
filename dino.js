@@ -284,7 +284,7 @@ window.onload = function () {
         requestAnimationFrame(update);
         setInterval(placeCactus, 1500); //1500 milliseconds = 1.5 seconds
         // Play start sound once (might be blocked until interaction)
-        sonDebut.play().catch(e => console.log("Audio autoplay blocked, will start on interaction"));
+      
         document.addEventListener("keydown", (e) => {
             if (audioCtx.state === 'suspended') {
                 audioCtx.resume();
